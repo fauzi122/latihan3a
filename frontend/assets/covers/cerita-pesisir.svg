@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" role="img" aria-labelledby="title description">
+  <title id="title">Cerita dari Pesisir</title>
+  <desc id="description">Perahu kecil mengarungi laut pesisir saat matahari senja.</desc>
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f6a777"/>
+      <stop offset=".5" stop-color="#f3cf91"/>
+      <stop offset="1" stop-color="#4f9da0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="840" fill="url(#sunset)"/>
+  <circle cx="443" cy="260" r="91" fill="#fff1bf"/>
+  <path d="M0 433c95-26 154-13 230 4s157 2 230-13c50-10 94-7 140 5v411H0z" fill="#287c8b"/>
+  <path d="M0 520c94-24 158 14 249-2 106-19 196-12 351 8" fill="none" stroke="#a8e0d1" stroke-width="8" opacity=".75"/>
+  <path d="M0 618c91-25 168 5 259-8 107-15 222-15 341 7" fill="none" stroke="#a8e0d1" stroke-width="6" opacity=".6"/>
+  <path d="M193 516h221l-31 50H228z" fill="#713f43"/>
+  <path d="M296 343v172" stroke="#593f4f" stroke-width="11"/>
+  <path d="M285 359 211 487h74z" fill="#fff4d6"/>
+  <path d="M307 378 382 493h-75z" fill="#ef855c"/>
+  <path d="M0 716c102-39 177-12 262 7 124 27 225-27 338-4v121H0z" fill="#20566b"/>
+  <text x="52" y="77" fill="#fff3d4" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4">PUSTAKA BAHARI • CERITA RAKYAT</text>
+  <text x="52" y="686" fill="#fff8e6" font-family="sans-serif" font-size="48" font-weight="800">CERITA DARI</text>
+  <text x="52" y="744" fill="#fff8e6" font-family="sans-serif" font-size="48" font-weight="800">PESISIR</text>
+  <text x="55" y="798" fill="#c4f0e2" font-family="sans-serif" font-size="20" font-weight="700">SEKAR AYU</text>
+</svg>

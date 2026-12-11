@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" role="img" aria-labelledby="title description">
+  <title id="title">Matematika yang Menyenangkan</title>
+  <desc id="description">Bentuk-bentuk geometri warna-warni mengelilingi simbol matematika.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#254db2"/>
+      <stop offset="1" stop-color="#5a87df"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="840" fill="url(#blue)"/>
+  <circle cx="119" cy="211" r="68" fill="#ffcf70"/>
+  <rect x="361" y="132" width="116" height="116" rx="26" transform="rotate(15 361 132)" fill="#ff8d79"/>
+  <path d="m308 280 72 125H236z" fill="#9de2cc"/>
+  <path d="M73 392h124M135 330v124" stroke="#fff7df" stroke-width="19" stroke-linecap="round"/>
+  <path d="M403 346h110" stroke="#fff7df" stroke-width="19" stroke-linecap="round"/>
+  <path d="m105 510 45 45m0-45-45 45" stroke="#ffcf70" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="421" cy="520" r="49" fill="none" stroke="#f5f4e8" stroke-width="14"/>
+  <path d="M0 623c83-33 163-13 238 4 98 23 207-29 362-2v215H0z" fill="#213775" opacity=".78"/>
+  <text x="53" y="77" fill="#dbe8ff" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4">CERDAS PUSTAKA • PENDIDIKAN</text>
+  <text x="53" y="683" fill="#fff9e9" font-family="sans-serif" font-size="43" font-weight="800">MATEMATIKA</text>
+  <text x="53" y="738" fill="#fff9e9" font-family="sans-serif" font-size="39" font-weight="800">YANG MENYENANGKAN</text>
+  <text x="56" y="793" fill="#b9f1df" font-family="sans-serif" font-size="20" font-weight="700">ARUNA WIJAYA</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" role="img" aria-labelledby="title description">
+  <title id="title">Rahasia Kebun Bintang</title>
+  <desc id="description">Taman malam ajaib dengan bunga-bunga bercahaya di bawah bulan.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#24194f"/>
+      <stop offset="1" stop-color="#753b84"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe89a"/>
+      <stop offset="1" stop-color="#ffbf69" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="840" fill="url(#night)"/>
+  <circle cx="453" cy="189" r="114" fill="url(#glow)"/>
+  <circle cx="453" cy="189" r="57" fill="#fff0b5"/>
+  <circle cx="476" cy="173" r="57" fill="#34265f"/>
+  <g fill="#fff1bb">
+    <path d="m102 154 7 17 18 2-14 11 4 18-15-10-15 10 5-18-15-11 18-2z"/>
+    <path d="m271 104 5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z"/>
+    <circle cx="169" cy="261" r="4"/><circle cx="349" cy="298" r="4"/><circle cx="528" cy="363" r="4"/>
+  </g>
+  <path d="M0 593c110-59 214 8 322-29 102-34 165-9 278 20v256H0z" fill="#29254c"/>
+  <path d="M0 665c119-45 233 5 338-20 101-24 174-9 262 8v187H0z" fill="#1e473f"/>
+  <g stroke="#91d58b" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M126 690v-130m0 72-36-38m36 60 41-46M280 700V554m0 84-41-42m41 66 44-48M440 698V560m0 67-36-41m36 61 39-48"/>
+  </g>
+  <g fill="#ffb5d7">
+    <circle cx="90" cy="579" r="18"/><circle cx="164" cy="605" r="18"/><circle cx="239" cy="572" r="19"/>
+  </g>
+  <g fill="#f8d77b">
+    <circle cx="324" cy="594" r="18"/><circle cx="404" cy="583" r="18"/><circle cx="479" cy="580" r="18"/>
+  </g>
+  <text x="58" y="88" fill="#f7c5e1" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="5">PUSTAKA PELITA • FIKSI REMAJA</text>
+  <text x="58" y="715" fill="#fff6dc" font-family="sans-serif" font-size="47" font-weight="800">RAHASIA</text>
+  <text x="58" y="770" fill="#fff6dc" font-family="sans-serif" font-size="47" font-weight="800">KEBUN BINTANG</text>
+  <text x="60" y="812" fill="#f7c5e1" font-family="sans-serif" font-size="20" font-weight="700">NARA PUTRI</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" role="img" aria-labelledby="title description">
+  <title id="title">Atlas Langit Nusantara</title>
+  <desc id="description">Ilustrasi peta kepulauan di bawah langit malam berbintang.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10234f"/>
+      <stop offset="1" stop-color="#2877a8"/>
+    </linearGradient>
+    <linearGradient id="island" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#f8d77b"/>
+      <stop offset="1" stop-color="#e99055"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="840" fill="url(#sky)"/>
+  <circle cx="477" cy="174" r="77" fill="#fff2c4" opacity=".92"/>
+  <circle cx="506" cy="150" r="77" fill="#173664"/>
+  <g fill="#fff2c4" opacity=".9">
+    <circle cx="95" cy="130" r="5"/><circle cx="174" cy="208" r="4"/><circle cx="362" cy="105" r="4"/>
+    <circle cx="523" cy="321" r="5"/><circle cx="91" cy="380" r="4"/><circle cx="434" cy="404" r="3"/>
+  </g>
+  <path d="M66 522c66-32 99-2 137-14 40-12 57-45 95-28 33 14 46 7 76-5 41-17 64 5 107-1 25-4 40-16 58-13v379H66z" fill="#165c78"/>
+  <g fill="url(#island)" stroke="#fff1bd" stroke-width="3">
+    <path d="m101 453 25-17 24 11 8 21-16 18-31-4-17-12z"/>
+    <path d="m200 479 21-12 24 10-2 15-27 13-21-9z"/>
+    <path d="m282 452 28-13 25 12 4 19-33 11-27-12z"/>
+    <path d="m361 477 32-19 27 9 9 20-26 13-35-5z"/>
+    <path d="m451 451 21-11 19 9-5 17-22 8-16-9z"/>
+  </g>
+  <path d="M66 567c97 24 163-11 243 5s153 21 265-7" fill="none" stroke="#9fe3dc" stroke-width="5" opacity=".72"/>
+  <text x="58" y="95" fill="#c6e7ff" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="5">CAKRAWALA ILMU • 01</text>
+  <text x="58" y="650" fill="#fff7df" font-family="sans-serif" font-size="47" font-weight="800">ATLAS LANGIT</text>
+  <text x="58" y="708" fill="#fff7df" font-family="sans-serif" font-size="47" font-weight="800">NUSANTARA</text>
+  <text x="61" y="754" fill="#c6e7ff" font-family="sans-serif" font-size="19" letter-spacing="2">JELAJAHI BUMI, BACA ANGKASA</text>
+  <text x="61" y="798" fill="#f8d77b" font-family="sans-serif" font-size="18" font-weight="700">RAKA PRADIPTA</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" role="img" aria-labelledby="title description">
+  <title id="title">Jejak Sejarah Nusantara</title>
+  <desc id="description">Gerbang candi dan matahari terbit dengan siluet kepulauan.</desc>
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f7c47b"/>
+      <stop offset=".56" stop-color="#db775d"/>
+      <stop offset="1" stop-color="#493b59"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="840" fill="url(#dawn)"/>
+  <circle cx="300" cy="334" r="128" fill="#ffe5a0"/>
+  <path d="M0 432c91-35 161-19 235 1 98 27 239-23 365 3v404H0z" fill="#39465b"/>
+  <path d="M176 574V406l44-55 44 55v168m-88-105h88m-66-34h44m-58 105h72" fill="none" stroke="#f6d69a" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M334 574V445l39-48 39 48v129m-78-84h78m-58-30h38m-50 86h62" fill="none" stroke="#c88763" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M0 617c72-17 105-5 158 10 50 14 89-9 132-4 61 8 95 22 161 2 48-15 91-14 149-4v219H0z" fill="#24394d"/>
+  <g fill="#f8d994">
+    <path d="m82 501 18-11 17 8-3 13-20 8-14-7z"/>
+    <path d="m120 520 18-8 13 8-4 12-17 7-14-7z"/>
+    <path d="m447 502 15-10 18 6 3 12-21 10-17-7z"/>
+    <path d="m485 520 17-9 15 7-2 12-19 7-14-7z"/>
+  </g>
+  <text x="55" y="76" fill="#fff1d2" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4">AKSARA MUDA • SEJARAH</text>
+  <text x="55" y="689" fill="#fff4dd" font-family="sans-serif" font-size="45" font-weight="800">JEJAK SEJARAH</text>
+  <text x="55" y="746" fill="#fff4dd" font-family="sans-serif" font-size="45" font-weight="800">NUSANTARA</text>
+  <text x="58" y="799" fill="#f8d994" font-family="sans-serif" font-size="20" font-weight="700">MAYA LESTARI</text>
+</svg>
